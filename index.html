@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日本の文化史：明治から現代へ - 近代化の軌跡</title>
+    <!-- Tailwind CSS CDNをロード -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Interフォントを使用 -->
+    <style>
+        body {
+            font-family: "Inter", "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, sans-serif;
+            background-color: #f8f9fa; /* 薄い背景色 */
+        }
+        .era-gradient-1 { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); } /* 明治 */
+        .era-gradient-2 { background: linear-gradient(135deg, #a78bfa 0%, #c4b5fd 100%); } /* 大正 */
+        .era-gradient-3 { background: linear-gradient(135deg, #b91c1c 0%, #ef4444 100%); } /* 戦時下 */
+        .era-gradient-4 { background: linear-gradient(135deg, #059669 0%, #10b981 100%); } /* 占領期 */
+        .era-gradient-5 { background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%); } /* 高度成長 */
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- ヘッダー -->
+    <header class="bg-gray-800 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-2">
+                日本の文化史：明治から現代へ
+            </h1>
+            <p class="text-xl sm:text-2xl font-light text-gray-300">
+                近代化・大衆化・戦後の復興を辿る文化の変遷
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+
+        <!-- セクション 1: 時代ごとの概説 -->
+        <section class="mb-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-gray-800 mb-10 border-b-4 border-yellow-500 pb-3">
+                Ⅰ. 時代別概説：文化のキーワード
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+
+                <!-- カード 1: 明治の文化 -->
+                <div class="era-gradient-1 p-6 rounded-xl shadow-xl text-white transform transition duration-300 hover:scale-[1.02]">
+                    <h3 class="text-2xl font-bold mb-3 border-b border-white/50 pb-2 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                        明治の文化 (1868年〜)
+                    </h3>
+                    <p class="mb-4 font-medium opacity-90">文明開化と近代化の波</p>
+                    <ul class="list-disc ml-5 space-y-2 text-sm">
+                        <li>**世相:** 文明開化、ザンギリ頭、洋服、煉瓦街、牛鍋</li>
+                        <li>**交通:** 鉄道（新橋〜横浜）、人力車</li>
+                        <li>**文学:** 写実主義、ロマン主義、自然主義文学</li>
+                        <li>**教育:** 学校体系の整備</li>
+                    </ul>
+                </div>
+
+                <!-- カード 2: 大正の文化 -->
+                <div class="era-gradient-2 p-6 rounded-xl shadow-xl text-white transform transition duration-300 hover:scale-[1.02]">
+                    <h3 class="text-2xl font-bold mb-3 border-b border-white/50 pb-2 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        大正の文化 (1912年〜)
+                    </h3>
+                    <p class="mb-4 font-medium opacity-90">大衆文化の開花と大正ロマン</p>
+                    <ul class="list-disc ml-5 space-y-2 text-sm">
+                        <li>**世相:** モガ・モボ、モダンライフ、文化住宅、カレーライス</li>
+                        <li>**メディア:** **ラジオ放送開始 (1925年)**、映画、レコード</li>
+                        <li>**文学:** 個性尊重、新感覚派、プロレタリア文学</li>
+                        <li>**思想:** マルクス主義の影響、デモクラシーの風潮</li>
+                    </ul>
+                </div>
+
+                <!-- カード 3: 戦時下・占領期の文化 -->
+                <div class="era-gradient-3 p-6 rounded-xl shadow-xl text-white transform transition duration-300 hover:scale-[1.02] md:col-span-1 xl:col-span-1">
+                    <h3 class="text-2xl font-bold mb-3 border-b border-white/50 pb-2 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 002.944 12c0 4.291 1.155 8.24 3.04 11.056A11.955 11.955 0 0112 21.056a11.955 11.955 0 018.618-3.04A12.001 12.001 0 0021.056 12a12.001 12.001 0 00-3.04-8.618z" />
+                        </svg>
+                        戦時下の文化 (~1945年)
+                    </h3>
+                    <p class="mb-4 font-medium opacity-90">国家による統制と動員</p>
+                    <ul class="list-disc ml-5 space-y-2 text-sm">
+                        <li>**思想:** 全体主義、国体論、言論統制の強化</li>
+                        <li>**文化:** 戦争文学、メディアの戦時色への転換</li>
+                    </ul>
+                </div>
+
+                <!-- カード 4: 占領期の文化 -->
+                <div class="era-gradient-4 p-6 rounded-xl shadow-xl text-white transform transition duration-300 hover:scale-[1.02] md:col-span-1 xl:col-span-1">
+                    <h3 class="text-2xl font-bold mb-3 border-b border-white/50 pb-2 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.61 11.75c-.326-.787-1.077-1.25-1.92-1.25s-1.594.463-1.92 1.25L12 18.5l-4.77-6.75c-.326-.787-1.077-1.25-1.92-1.25S3.336 10.963 3.01 11.75L.5 18h23l-2.89-6.25zM12 5v.01" />
+                        </svg>
+                        占領期の文化 (1945年~)
+                    </h3>
+                    <p class="mb-4 font-medium opacity-90">民主化と個人の解放</p>
+                    <ul class="list-disc ml-5 space-y-2 text-sm">
+                        <li>**思想:** 民主化、マルクス主義の復活、天皇制タブーの解消</li>
+                        <li>**文化財:** **文化財保護法制定 (1950年)**</li>
+                        <li>**世相:** アメリカ文化の流入（リンゴの唄、野球）</li>
+                    </ul>
+                </div>
+                
+                 <!-- カード 5: 高度経済成長期の文化 -->
+                 <div class="era-gradient-5 p-6 rounded-xl shadow-xl text-white transform transition duration-300 hover:scale-[1.02] xl:col-span-1 md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-3 border-b border-white/50 pb-2 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2-3-.895-3-2 1.343-2 3-2zM12 4c-3.313 0-6 2.45-6 6 0 2.85 2.05 5.23 4.8 5.86l-1.35 4.05h4.9l-1.35-4.05c2.75-.63 4.8-3.01 4.8-5.86 0-3.55-2.687-6-6-6z" />
+                        </svg>
+                        高度経済成長期 (1950年代半ば~)
+                    </h3>
+                    <p class="mb-4 font-medium opacity-90">豊かさの実感と消費社会の到来</p>
+                    <ul class="list-disc ml-5 space-y-2 text-sm">
+                        <li>**生活:** 「3C」（カラーテレビ、カー、クーラー）の普及</li>
+                        <li>**食文化:** インスタント食品、洋風化、**カレーライス**の普及</li>
+                        <li>**社会:** 週休二日制、レジャー文化の定着</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- セクション 2: テーマ別横断解説 -->
+        <section class="mb-16 pt-10">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-gray-800 mb-10 border-b-4 border-indigo-500 pb-3">
+                Ⅱ. テーマ別解説：文化の横断的な流れ
+            </h2>
+
+            <!-- サブセクション 2.1: 文学と学術 -->
+            <div class="bg-white p-8 rounded-xl shadow-lg mb-10">
+                <h3 class="text-2xl font-semibold text-indigo-700 mb-6 border-b border-indigo-200 pb-2">
+                    文学と学術：個の探求と時代の制約
+                </h3>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full divide-y divide-gray-200">
+                        <thead>
+                            <tr class="bg-indigo-50">
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider rounded-tl-lg">時代</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">文学の傾向</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider rounded-tr-lg">学術・思想</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-white divide-y divide-gray-200">
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-indigo-900">明治</td>
+                                <td class="px-6 py-4">写実・ロマン・自然主義。西洋文学の思潮受容。</td>
+                                <td class="px-6 py-4">西洋科学の導入と教育制度（学校体系）の整備。</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-indigo-900">大正</td>
+                                <td class="px-6 py-4">個性の尊重（志賀直哉ら）、**プロレタリア文学**。</td>
+                                <td class="px-6 py-4">大正デモクラシーと**マルクス主義**の影響拡大。</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-indigo-900">戦時下</td>
+                                <td class="px-6 py-4">**戦争文学、転向文学**。言論統制下の創作。</td>
+                                <td class="px-6 py-4">全体主義（国体論）への傾倒。学問の動員。</td>
+                            </tr>
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap font-semibold text-indigo-900">戦後/占領期</td>
+                                <td class="px-6 py-4">戦争体験の表現、GHQによる**プレスコード**。</td>
+                                <td class="px-6 py-4">民主化理念の普及、**天皇制タブーの解消**。**日本学術会議**設置。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- サブセクション 2.2: メディアと大衆文化 -->
+            <div class="bg-white p-8 rounded-xl shadow-lg mb-10">
+                <h3 class="text-2xl font-semibold text-teal-700 mb-6 border-b border-teal-200 pb-2">
+                    メディアと大衆文化：生活を変えた情報革命
+                </h3>
+                <ul class="list-disc space-y-3 pl-6 text-gray-700">
+                    <li>**明治:** 新聞（大新聞）が世論形成と文学に貢献。伝統芸能（歌舞伎、新派劇）と西洋音楽・美術が並立。</li>
+                    <li>**大正:** **マス＝メディア**が成立。新聞・雑誌が部数を急増させるとともに、1925年の**ラジオ放送開始**、映画、レコードが普及し、大衆文化の基盤を築く。</li>
+                    <li>**占領期:** ラジオの娯楽番組が人気を呼び、**アメリカ文化**が流入（ジャズ、映画）。スポーツ（野球など）が人々の希望となる。</li>
+                    <li>**高度経済成長期:** **テレビ**（特にカラーテレビ）が家庭に普及し、文化の主要な担い手となる。「巨人・大鵬・卵焼き」などの消費ブームが起きる。</li>
+                </ul>
+            </div>
+
+            <!-- サブセクション 2.3: 生活と世相 -->
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+                <h3 class="text-2xl font-semibold text-red-700 mb-6 border-b border-red-200 pb-2">
+                    生活と世相：衣食住の近代化と豊かさ
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-bold text-red-800 mb-2">💡 文明開化〜大正ロマン</h4>
+                        <ul class="list-disc space-y-2 pl-6 text-gray-700 text-sm">
+                            <li>洋服、ザンギリ頭、煉瓦街、ガス灯など西洋風俗が普及（文明開化）。</li>
+                            <li>食文化に**牛鍋**、そして後の**カレーライス**などが定着。</li>
+                            <li>大正期にはサラリーマン層が増え、**文化住宅**やデパート、カフェが都市生活を象徴。</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-red-800 mb-2">🚀 戦後〜高度経済成長</h4>
+                        <ul class="list-disc space-y-2 pl-6 text-gray-700 text-sm">
+                            <li>戦時下の物資統制を経て、占領期にアメリカ文化が流入。</li>
+                            <li>高度成長期には**「3C」**（カー、クーラー、カラーテレビ）が普及し、生活水準が飛躍的に向上。</li>
+                            <li>**インスタント食品**が普及し、食の簡便化・多様化が進む。**週休二日制**が広がり、レジャー文化が定着。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-gray-800 text-white text-center p-6 mt-12">
+        <p class="text-sm">© 2023 日本の文化史概観 (資料「03日本史｜文化史（明治～現代）」に基づき作成)</p>
+    </footer>
+
+</body>
+</html>
